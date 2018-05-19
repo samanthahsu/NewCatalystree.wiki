@@ -1,3 +1,3 @@
 Welcome to the NewCatalystree wiki!
 
-This is a testing page... how does this work????
+Past change logs will be stored here for your, and mine convenience!
